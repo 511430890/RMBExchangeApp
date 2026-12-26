@@ -1,0 +1,18 @@
+name: 建议新功能
+description: 提议新增币种、快捷金额或其他使用体验改进
+title: "[建议] "
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 哪一步不方便？
+      placeholder: 例如出差时经常在同一组外币之间切换，每次都要重新选币种。
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 希望怎样操作？
+      description: 如果是新增币种，请写出货币名称和三字母代码。
+    validations:
+      required: true

@@ -2,9 +2,11 @@
 
 一款中文 Android 汇率换算工具。输入金额就能看到结果和单位汇率，支持 31 种货币，可自选常用币种，也能在两种外币之间直接换算。
 
-**[下载 Android 安装包（v2.1）](https://github.com/511430890/RMBExchangeApp/releases/download/v2.1/RMBExchangeApp-2.1.apk)**　·　[查看版本说明](https://github.com/511430890/RMBExchangeApp/releases/tag/v2.1)
+**[下载 Android 安装包（v2.1）](https://github.com/511430890/RMBExchangeApp/releases/download/v2.1/RMBExchangeApp-2.1.apk)**　·　[版本说明](https://github.com/511430890/RMBExchangeApp/releases/tag/v2.1)　·　[反馈问题](https://github.com/511430890/RMBExchangeApp/issues/new/choose)　·　[参与开发](CONTRIBUTING.md)
 
-用 Android 手机下载上面的 APK，打开文件并按系统提示安装。建议使用 Android 8.0 或更高版本。此版本使用项目的调试签名，供试用。
+手机用户请点上方的 **下载 Android 安装包**，打开下载的 `RMBExchangeApp-2.1.apk`，按系统提示安装。建议使用 Android 8.0 或更高版本。此版本使用项目的调试签名，供试用。
+
+> 在 GitHub 网页里也可以打开 [Releases](https://github.com/511430890/RMBExchangeApp/releases)，在 **Assets** 下选择以 `.apk` 结尾的文件。绿色 **Code → Download ZIP** 下载的是项目源码。
 
 ## 第一次换算
 
